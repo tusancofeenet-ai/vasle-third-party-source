@@ -4,7 +4,7 @@ This public repository is a source-offer companion for the Vasle Android client-
 
 ## Publication status — incomplete
 
-The repository has been initialized with notices, license inventories, and patch metadata. The exact patch file and corresponding-source archives are prepared locally but are **not yet uploaded**: the connected GitHub interface available in this session supports text-file writes but not binary-file uploads. Until the source archives are publicly present and independently verified, this repository is **not a complete corresponding-source offer** and must not be relied on as satisfying any release obligation.
+The repository has been initialized with notices, license inventories, and patch metadata. The complete corresponding-source package has been prepared as a single ZIP file (`vasle-third-party-source-package.zip`, SHA-256 `ce5e9f5e64ba6ec43356e3363c33736748586791a3f902fbe9da334f7e834e02`). That binary package is **not yet uploaded**: the connected GitHub interface available in this session supports text-file writes but not binary-file uploads. Upload that ZIP to the repository root; until it is publicly present and independently verified, this repository is **not a complete corresponding-source offer** and must not be relied on as satisfying any release obligation.
 
 ## Prepared source packages (upload pending)
 

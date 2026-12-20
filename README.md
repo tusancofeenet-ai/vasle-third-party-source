@@ -17,7 +17,7 @@ The repository has been initialized with notices, license inventories, and patch
 - `THIRD_PARTY_NOTICES.md` — third-party license notices and scope.
 - `MPL-COVERED-SOURCES.md` — MPL source mapping and modified Xray file list.
 - `xray-client-licenses.csv`, `libxray-client-licenses.csv`, `gomobile-tool-licenses.csv` — dependency inventories; rows are module, immutable license URL, SPDX identifier.
-- `client-only-patch-summary.json` and `xray-client-only.patch` — exact patch metadata and patch.
+- `client-only-patch-summary.json` — exact patch metadata. The patch file is prepared locally; upload is pending.
 - `SHA256SUMS` — hashes for prepared archives and metadata. Archive hashes are supplied so uploaded packages can be checked.
 
 ## Important

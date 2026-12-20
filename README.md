@@ -4,7 +4,7 @@ This public repository is a source-offer companion for the Vasle Android client-
 
 ## Publication status — incomplete
 
-The repository has been initialized with notices, license inventories, patch metadata, and the exact Xray client-only patch. The corresponding-source archives are prepared locally but are **not yet uploaded**: the connected GitHub interface available in this session supports text-file writes but not binary-file uploads. Until the source archives are publicly present and independently verified, this repository is **not a complete corresponding-source offer** and must not be relied on as satisfying any release obligation.
+The repository has been initialized with notices, license inventories, and patch metadata. The exact patch file and corresponding-source archives are prepared locally but are **not yet uploaded**: the connected GitHub interface available in this session supports text-file writes but not binary-file uploads. Until the source archives are publicly present and independently verified, this repository is **not a complete corresponding-source offer** and must not be relied on as satisfying any release obligation.
 
 ## Prepared source packages (upload pending)
 

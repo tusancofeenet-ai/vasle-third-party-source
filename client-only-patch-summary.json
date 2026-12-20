@@ -1,0 +1,21 @@
+{
+  "upstream_commit": "676eaf66f8f05d4d558ee7a74b4736623d3feeb9",
+  "modified_files": [
+    "transport/internet/reality/reality.go",
+    "transport/internet/reality/config.go",
+    "transport/internet/tcp/hub.go",
+    "transport/internet/grpc/hub.go",
+    "transport/internet/splithttp/hub.go",
+    "proxy/proxy.go",
+    "proxy/trojan/server.go",
+    "proxy/vless/inbound/inbound.go"
+  ],
+  "removed_external_reality_server_adapter": true,
+  "removed_server_only_reality.Conn_consumers": true,
+  "retained_outbound_uclient": true,
+  "retained_non_reality_tcp_grpc_xhttp_listeners": true,
+  "external_reality_go_references_remaining": [],
+  "server_reality_hooks_remaining": [],
+  "patch_sha256": "eaa3bdd1a2b00747b3aef374248ee938cbd2a116cd64dc136e4a23df298ab672",
+  "patch_bytes": 11398
+}

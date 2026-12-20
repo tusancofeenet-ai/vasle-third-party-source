@@ -1,4 +1,4 @@
-3a8f3c8805f8cf3086b469e27db7292011b651946708d35628ec95dc030dcb4d  xray-core-client-only-source.tar.gz
-3008e2ea89fe40ddcfd0d0f9e92f190541333905c49bb2eb998179613f73cc51  libxray-wrapper-source.tar.gz
-e3f2a0f4e3a8f8e6d9a1f2c5e0a9b5b8  gopher-luar-source.tar.gz (pending exact hash regeneration before upload)
+3a8f3c8805f8cf3086b469e27db7292011b651946708d35628ec95dc030dcb4d  xray-core-client-only-source.tar.gz (prepared; upload pending)
+83f6e65ff9622075d7848d79ce23d88dd8a865719465e8aa5ee385ef148caf49  gopher-luar-source.tar.gz (prepared; upload pending)
+3008e2ea89fe40ddcfd0d0f9e92f190541333905c49bb2eb998179613f73cc51  libxray-wrapper-source.tar.gz (prepared; upload pending)
 eaa3bdd1a2b00747b3aef374248ee938cbd2a116cd64dc136e4a23df298ab672  xray-client-only.patch

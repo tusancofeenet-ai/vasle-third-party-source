@@ -1,0 +1,5 @@
+golang.org/x/image,https://cs.opensource.google/go/x/image/+/v0.47.0:LICENSE,BSD-3-Clause
+golang.org/x/mobile,https://cs.opensource.google/go/x/mobile/+/HEAD:LICENSE,BSD-3-Clause
+golang.org/x/mod,https://cs.opensource.google/go/x/mod/+/v0.42.0:LICENSE,BSD-3-Clause
+golang.org/x/sync/errgroup,https://cs.opensource.google/go/x/sync/+/v0.24.0:LICENSE,BSD-3-Clause
+golang.org/x/tools,https://cs.opensource.google/go/x/tools/+/v0.52.0:LICENSE,BSD-3-Clause
